@@ -1,0 +1,6 @@
+com/foodiehub/gateway/config/JwtUtil.class
+com/foodiehub/gateway/filter/AuthenticationFilter.class
+com/foodiehub/gateway/controller/FallbackController.class
+com/foodiehub/gateway/config/GatewayRoutes.class
+com/foodiehub/gateway/ApiGatewayApplication.class
+com/foodiehub/gateway/filter/RateLimitingFilter.class

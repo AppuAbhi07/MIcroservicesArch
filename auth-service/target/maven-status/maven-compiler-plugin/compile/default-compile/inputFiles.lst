@@ -1,0 +1,13 @@
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/AuthServiceApplication.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/config/DataInitializer.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/config/JwtService.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/config/SecurityConfig.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/controller/AppInfoController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/controller/AuthController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/dto/AuthRequest.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/dto/AuthResponse.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/dto/RegisterRequest.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/entity/AppUser.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/exception/GlobalExceptionHandler.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/repository/AppUserRepository.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/auth-service/src/main/java/com/foodiehub/auth/service/AuthService.java

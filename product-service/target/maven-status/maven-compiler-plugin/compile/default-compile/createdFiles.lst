@@ -1,0 +1,7 @@
+com/foodiehub/product/config/DataInitializer.class
+com/foodiehub/product/repository/ProductRepository.class
+com/foodiehub/product/entity/Product.class
+com/foodiehub/product/exception/GlobalExceptionHandler.class
+com/foodiehub/product/ProductServiceApplication.class
+com/foodiehub/product/controller/AppInfoController.class
+com/foodiehub/product/controller/ProductController.class

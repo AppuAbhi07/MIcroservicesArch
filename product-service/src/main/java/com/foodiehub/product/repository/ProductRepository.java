@@ -1,0 +1,1 @@
+package com.foodiehub.product.repository; import com.foodiehub.product.entity.Product; import org.springframework.data.jpa.repository.JpaRepository; public interface ProductRepository extends JpaRepository<Product, Long> {}

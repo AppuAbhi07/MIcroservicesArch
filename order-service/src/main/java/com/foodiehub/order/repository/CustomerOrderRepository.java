@@ -1,0 +1,1 @@
+package com.foodiehub.order.repository; import com.foodiehub.order.entity.CustomerOrder; import org.springframework.data.jpa.repository.JpaRepository; import java.util.List; public interface CustomerOrderRepository extends JpaRepository<CustomerOrder, Long> { List<CustomerOrder> findByUsername(String username); }

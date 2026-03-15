@@ -1,0 +1,7 @@
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/ProductServiceApplication.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/config/DataInitializer.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/controller/AppInfoController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/controller/ProductController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/entity/Product.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/exception/GlobalExceptionHandler.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/product-service/src/main/java/com/foodiehub/product/repository/ProductRepository.java

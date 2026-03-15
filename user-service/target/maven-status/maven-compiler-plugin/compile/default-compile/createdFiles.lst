@@ -1,0 +1,7 @@
+com/foodiehub/user/repository/UserProfileRepository.class
+com/foodiehub/user/exception/GlobalExceptionHandler.class
+com/foodiehub/user/config/DataInitializer.class
+com/foodiehub/user/entity/UserProfile.class
+com/foodiehub/user/controller/AppInfoController.class
+com/foodiehub/user/controller/UserController.class
+com/foodiehub/user/UserServiceApplication.class

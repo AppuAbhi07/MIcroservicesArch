@@ -1,0 +1,7 @@
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/UserServiceApplication.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/config/DataInitializer.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/controller/AppInfoController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/controller/UserController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/entity/UserProfile.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/exception/GlobalExceptionHandler.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/user-service/src/main/java/com/foodiehub/user/repository/UserProfileRepository.java

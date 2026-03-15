@@ -1,0 +1,6 @@
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/ApiGatewayApplication.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/config/GatewayRoutes.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/config/JwtUtil.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/controller/FallbackController.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/filter/AuthenticationFilter.java
+/Users/abhishek/Downloads/foodiehub-microservices-no-lombok-standalone/api-gateway/src/main/java/com/foodiehub/gateway/filter/RateLimitingFilter.java
